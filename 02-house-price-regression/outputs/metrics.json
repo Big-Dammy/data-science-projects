@@ -1,0 +1,19 @@
+{
+  "dataset": "synthetic housing sales (seed 7)",
+  "n_properties": 4000,
+  "median_price_gbp_k": 338.0,
+  "test_mae_gbp_k": 20.78,
+  "test_rmse_gbp_k": 26.34,
+  "test_mape_percent": 7.13,
+  "test_r2": 0.941,
+  "mean_baseline_mae_gbp_k": 87.34,
+  "coefficients_gbp_k_per_unit": {
+    "area_sqm": 2.331,
+    "bedrooms": 11.916,
+    "bathrooms": 13.594,
+    "age_years": -0.548,
+    "distance_centre_km": -4.552,
+    "garden": 15.695,
+    "energy_rating": 6.65
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "dataset": "synthetic e-commerce customers (seed 11)",
+  "n_customers": 4200,
+  "elbow_inertia_by_k": {
+    "2": 6627.0,
+    "3": 3515.4,
+    "4": 2336.9,
+    "5": 2135.3,
+    "6": 1870.3,
+    "7": 1556.8,
+    "8": 1457.5
+  },
+  "chosen_k": 4,
+  "inertia": 2336.9,
+  "segments": {
+    "New / occasional": {
+      "customers": 1192,
+      "avg_recency_days": 16.0,
+      "avg_frequency_orders": 2.4,
+      "avg_monetary_gbp": 155.0
+    },
+    "Lapsed - win back": {
+      "customers": 719,
+      "avg_recency_days": 221.2,
+      "avg_frequency_orders": 3.5,
+      "avg_monetary_gbp": 255.3
+    },
+    "Loyal high spenders": {
+      "customers": 878,
+      "avg_recency_days": 18.5,
+      "avg_frequency_orders": 22.1,
+      "avg_monetary_gbp": 1487.7
+    },
+    "Regulars": {
+      "customers": 1411,
+      "avg_recency_days": 46.2,
+      "avg_frequency_orders": 9.2,
+      "avg_monetary_gbp": 536.1
+    }
+  }
+}

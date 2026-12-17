@@ -1,0 +1,24 @@
+{
+  "dataset": "synthetic telecom customers (seed 42)",
+  "n_customers": 6000,
+  "churn_rate": 0.4012,
+  "test_accuracy": 0.7293,
+  "precision": 0.6781,
+  "recall": 0.5756,
+  "f1": 0.6227,
+  "roc_auc": 0.8038,
+  "confusion_matrix": {
+    "tp": 335,
+    "fp": 159,
+    "fn": 247,
+    "tn": 759
+  },
+  "standardised_coefficients": {
+    "tenure_months": -0.755,
+    "monthly_charge": 0.439,
+    "support_calls": 0.586,
+    "late_payments": 0.505,
+    "annual_contract": -0.648,
+    "usage_gb": -0.129
+  }
+}

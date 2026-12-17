@@ -1,0 +1,19 @@
+{
+  "dataset": "simulated checkout A/B test (seed 5)",
+  "visitors_per_group": 9000,
+  "control_conversion": 0.0983,
+  "treatment_conversion": 0.1149,
+  "absolute_lift_pp": 1.656,
+  "relative_lift_percent": 16.84,
+  "z_statistic": 3.599,
+  "p_value": 0.00032,
+  "lift_95ci_pp": [
+    0.754,
+    2.557
+  ],
+  "sample_needed_per_group_for_1pp_lift": 14751,
+  "estimated_extra_orders_per_month": 2980,
+  "estimated_extra_revenue_gbp_per_month": 190720,
+  "peeking_false_positive_rate_9_daily_checks": 0.2,
+  "decision": "Ship treatment"
+}

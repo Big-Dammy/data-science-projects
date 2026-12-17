@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic movie ratings (seed 23)",
+  "users": 600,
+  "movies": 400,
+  "ratings": 45000,
+  "rmse_global_mean_baseline": 1.3107,
+  "rmse_movie_mean_baseline": 1.2699,
+  "rmse_matrix_factorisation": 0.7584,
+  "mae_matrix_factorisation": 0.5743,
+  "precision_at_10": 0.0284,
+  "users_evaluated_for_precision": 598
+}
